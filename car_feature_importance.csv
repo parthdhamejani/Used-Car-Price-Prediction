@@ -1,0 +1,407 @@
+Feature,Importance
+categorical__fuel_type_Diesel,0.10812316825193638
+categorical__brand_Mercedes-Benz,0.09790527372536521
+numeric__year,0.08303013763638539
+numeric__age,0.08152474810950514
+categorical__transmission_Automatic,0.07594225060851681
+categorical__transmission_Manual,0.060917752080878844
+categorical__brand_BMW,0.05900085465894276
+numeric__km_driven,0.0387719995512993
+categorical__brand_Land Rover,0.02393397784379552
+categorical__model_Fortuner,0.021551518497795297
+categorical__brand_Lexus,0.020564082526189187
+categorical__brand_Mini,0.019008146935097142
+categorical__brand_Toyota,0.018535697413604304
+categorical__brand_Maruti Suzuki,0.018043619939850066
+numeric__km_per_year,0.017392052955110305
+categorical__brand_Audi,0.015899274404281176
+categorical__model_Wrangler,0.012184552195321573
+categorical__model_Innova Crysta,0.008459794349933684
+categorical__brand_Volvo,0.008290281711172692
+categorical__model_S-Class,0.00749932462739722
+categorical__age_group_0-3 Years,0.0074645965946666636
+categorical__model_Q7,0.007443008595935826
+categorical__model_Range Rover Sport,0.007040078977525376
+categorical__brand_Jaguar,0.006995460134217773
+categorical__model_2.9 Sportback,0.006497440937517155
+categorical__model_Curvv,0.0060671590175142
+categorical__model_2.8 Legender 4X2,0.00570240828675742
+categorical__brand_Porsche,0.005654447594537028
+categorical__model_Innova Hycross,0.005628456694645085
+categorical__model_Range Rover Velar,0.005294674069130525
+categorical__model_Camry,0.005042777723854353
+categorical__model_GLS,0.005027073477516542
+categorical__model_XC60,0.004483085960783488
+categorical__model_G,0.004264158076106705
+categorical__model_GLA Class,0.003934321677917126
+categorical__model_7 Series,0.0035245221080144043
+categorical__model_Endeavour,0.0034342506903521962
+categorical__model_X1,0.0027035375242693174
+categorical__brand_Mahindra,0.002702343923473625
+categorical__brand_Hyundai,0.002407798210501983
+categorical__model_Carnival,0.0023761089652476774
+categorical__model_Ertiga,0.0022102366845926126
+categorical__model_X6,0.00216286111475922
+categorical__age_group_7-10 Years,0.002133286697732358
+categorical__brand_Ford,0.0020905265083894474
+categorical__model_CLA,0.0019974649858958207
+categorical__model_Range Rover,0.0019343523058970105
+categorical__model_ES,0.0019319944736805293
+categorical__model_Macan,0.0019233933487090877
+categorical__model_Creta,0.0018690924026168894
+categorical__model_Land Cruiser Prado,0.0018450721275757353
+categorical__brand_Tata,0.0017763818584328273
+categorical__model_5 Series,0.0017631350779015993
+categorical__age_group_4-6 Years,0.0017385531281961216
+categorical__fuel_type_Hybrid/CNG,0.0017033768828060795
+categorical__brand_Jeep,0.0016653476608564704
+categorical__model_XC 90,0.001663195913418385
+categorical__fuel_type_Petrol,0.001646184857592601
+categorical__model_GLE COUPE,0.0016239379191276173
+categorical__owner_second,0.0015902567619435423
+categorical__brand_MG,0.0015897803367216471
+categorical__model_GL-Class,0.001507845304690687
+categorical__model_F-Pace,0.0015042448415876397
+categorical__model_Grand Vitara,0.0014616781734280273
+categorical__owner_first,0.0014312031968331381
+categorical__model_Kodiaq,0.0014215827454225052
+categorical__model_Land Cruiser,0.0014140758058114743
+categorical__model_Superb,0.0014044046853689837
+categorical__brand_Renault,0.0013610112286063392
+categorical__model_C-Class,0.0013508425436116178
+categorical__model_Panamera,0.0013150704387103155
+categorical__model_Cayenne,0.0012356670829986617
+categorical__age_group_11-15 Years,0.0011484685246913858
+categorical__model_E-Class,0.0011266678294923579
+categorical__model_XUV700,0.001074404188798744
+categorical__model_Invicto,0.001029762575186709
+categorical__model_Range Rover Evoque,0.0010197298668567344
+categorical__model_X5,0.0009523627311569512
+categorical__model_Beetle,0.0009307524404340008
+categorical__model_Urban Cruiser Hyryder,0.0008747448304904036
+categorical__model_GLA,0.0007827770399444705
+categorical__brand_Skoda,0.0007733013214705401
+categorical__model_XC90,0.0007674867653289961
+categorical__brand_Volkswagen,0.000758356484280883
+categorical__model_XL6,0.0006866640034722991
+categorical__model_GLE Class,0.0006866608630258515
+categorical__model_AMG C 43,0.0006831950609948824
+categorical__model_Thar,0.0006775636901553843
+categorical__brand_Kia,0.0006677426861260326
+categorical__model_Gloster,0.000636420921970568
+categorical__model_Seltos,0.0006185935610060187
+categorical__model_XUV500,0.0006167569928841596
+categorical__model_Innova,0.0005713446556007004
+categorical__model_Scorpio,0.0005642912300642311
+categorical__model_V-Class,0.0005279665521079925
+categorical__model_Estima,0.0005276275464993845
+categorical__model_X3,0.0005211566895480116
+categorical__model_Octavia,0.0005196322296267917
+categorical__model_XJ,0.0005117512144339982
+categorical__model_Compass,0.0004959303202461789
+categorical__model_2 Series,0.0004942858272433558
+categorical__model_City,0.00048045819641232766
+categorical__model_Rapid,0.0004765318506799403
+categorical__model_Amaze,0.0004601018345136259
+categorical__model_NX,0.00045067341034400483
+categorical__model_3 Series GT,0.0004455822468803545
+categorical__model_A6,0.0004332379035318455
+categorical__model_Verna,0.00042472962506956495
+categorical__model_Alcazar,0.00042237549114943753
+categorical__model_Z4,0.0004218520859602876
+categorical__model_Discovery Sport,0.0004204575985219088
+categorical__brand_Chevrolet,0.00041321423849423474
+categorical__model_GLC,0.0004055384558452873
+categorical__model_Tiguan,0.000405076689770266
+categorical__model_A-Class Limousine,0.00039258184570001737
+categorical__model_M-Class,0.00038743348632639237
+categorical__brand_Honda,0.00038001676587698537
+categorical__model_A4,0.0003658014524446045
+categorical__model_i20,0.00036142378375173955
+categorical__model_Tiguan All Space,0.0003584749856132556
+categorical__model_A8 L,0.00035223649723468823
+categorical__model_Nexon,0.0003521116864501351
+categorical__model_Sonet,0.00035134665607770225
+categorical__model_Aura,0.00035097065257211964
+categorical__model_3 Series,0.0003497243024099363
+categorical__model_Q3,0.0003373029431310038
+categorical__model_Grand i10 Nios,0.0003349921827952155
+categorical__model_KWID,0.0003304722084977099
+categorical__model_GLE,0.0003302364781797873
+categorical__model_Duster,0.00032684133494330066
+categorical__model_XF,0.00032058491457547764
+categorical__model_X4,0.00031945974559149536
+categorical__model_Harrier,0.0003167542246696273
+categorical__model_Hector,0.00031521367292422037
+categorical__model_S90,0.00030613943834854705
+categorical__model_Urban Cruiser,0.0002887189379325888
+categorical__model_SLK-Class,0.000286525979515375
+categorical__model_Venue,0.0002785270674364727
+categorical__model_Alturas G4,0.0002722680738565183
+categorical__model_Ciaz,0.00027146997887816915
+categorical__model_GLC Class,0.00026211982699227187
+categorical__model_CRV,0.0002537063732610066
+categorical__model_XUV 300,0.00024797202937111774
+categorical__model_Alto-800,0.00024674667621373854
+categorical__model_Baleno,0.0002374300600873029
+categorical__model_Elantra,0.000237388656200135
+categorical__model_6 Series GT,0.0002349533974246309
+categorical__model_Glanza,0.00022875057281629071
+categorical__model_Punch ,0.0002181035779010535
+categorical__model_Corolla Altis,0.00020877651634868067
+categorical__model_Bolero,0.0001969374625895107
+categorical__brand_Datsun,0.00019034451544293766
+categorical__model_Cooper 3 DOOR,0.00018546682648395407
+categorical__model_Fluidic Verna,0.00018467961420365981
+categorical__model_Cooper Countryman,0.00017965518429746292
+categorical__model_Swift-Dzire,0.00017654398987028826
+categorical__model_Cooper S,0.0001749010574965062
+categorical__model_A-class Limousine,0.00017143223489955706
+categorical__model_Scorpio Classic,0.0001693986712079224
+categorical__model_Tucson,0.000160299234420735
+categorical__model_Pajero Sport,0.0001598425556102474
+categorical__model_Freelander 2,0.00015637308256469918
+categorical__model_maruti-suzuki-brezza,0.0001552409137775846
+categorical__model_Civic,0.00015312651380753846
+categorical__model_Polo,0.00014856542239940446
+categorical__model_Swift,0.00014698802196497096
+categorical__brand_Mitsubishi,0.00013980476046350477
+categorical__model_Hector Plus,0.00013349566209101875
+categorical__model_Jimny,0.00013072374164291013
+categorical__brand_Isuzu,0.00012651422857230745
+categorical__model_Vitara-Brezza,0.0001239741942560055
+categorical__model_Q5,0.00012132874056174798
+categorical__model_Etios,0.00011560548664000037
+categorical__model_Brezza,0.0001137315488629291
+categorical__model_Eon,0.00011314590596914667
+categorical__model_Scorpio-N,0.00011087632809934758
+categorical__brand_Nissan,0.00011014340048145649
+categorical__model_TUV,0.00011010533162230983
+categorical__model_Bolero Neo,0.00010644463633971172
+categorical__model_Discovery,0.00010571617638180363
+categorical__model_Meridian,0.00010506976672525783
+categorical__model_Grand i10,0.00010487408641244031
+categorical__model_Omni,0.00010269554010107634
+categorical__model_Passat,0.00010268759019930523
+categorical__model_City Hybrid eHEV,0.00010139796411106964
+categorical__model_Cruze,9.912617001432328e-05
+categorical__model_Figo,9.894347064569282e-05
+categorical__model_Celerio,9.856642140471493e-05
+categorical__model_A3,9.805421236623071e-05
+categorical__model_Ecosport,9.630928683655095e-05
+categorical__model_City ZX,9.417772396892125e-05
+categorical__model_Safari,9.335102715910074e-05
+categorical__model_ASTOR,9.171844501690912e-05
+categorical__model_Taigun,8.904393601692165e-05
+categorical__model_Eeco,8.888043548516974e-05
+categorical__model_S60,8.855065397793958e-05
+categorical__model_Jazz,8.850683496412979e-05
+categorical__model_Triber,8.405392382454344e-05
+categorical__model_Alto-K10,8.347814141353774e-05
+categorical__model_A Class,8.282058281004035e-05
+categorical__model_D-Max V-Cross,8.101764558334122e-05
+categorical__model_Wagon-R,7.711729568270548e-05
+categorical__model_B Class,7.546453968279271e-05
+categorical__model_Cooper Convertible,7.382377749423562e-05
+categorical__model_XE,6.677877796951425e-05
+categorical__model_Jetta,6.665268351043667e-05
+categorical__model_i10,6.555221739985331e-05
+categorical__model_Santro,6.515767316467235e-05
+categorical__model_VentoTest,6.474834275482826e-05
+categorical__model_S-Presso,6.449906945597334e-05
+categorical__model_Others,6.307769102291663e-05
+categorical__model_Creta Facelift,5.9825034835282625e-05
+categorical__model_MUX,5.81931331078441e-05
+categorical__model_Tiago,5.8130451288268705e-05
+categorical__model_XC40,5.570692669468637e-05
+categorical__model_Altroz,5.326243103524957e-05
+categorical__model_5 DOOR,5.174676099372322e-05
+categorical__model_Elite i20,4.8798710687282166e-05
+categorical__model_Xylo,4.796803391839585e-05
+categorical__model_New i20,4.7879722245876e-05
+categorical__model_Beat,4.4398180686491916e-05
+categorical__model_LS,4.231595441666467e-05
+categorical__model_Nano,4.1817471584385315e-05
+categorical__model_Marazzo,4.000232092779321e-05
+categorical__model_Xcent Prime,3.9528439322149025e-05
+categorical__model_Scorpio N,3.94568236645067e-05
+categorical__model_Hexa,3.9091832394662186e-05
+categorical__model_Terrano,3.866727859017437e-05
+categorical__model_Rexton,3.844319218917024e-05
+categorical__model_6 Series,3.809276377226882e-05
+categorical__model_1000,3.7491747522881706e-05
+categorical__model_Swift Dzire,3.588594430589424e-05
+categorical__model_Zest,3.5272554731739e-05
+categorical__model_M340i,3.498954071067205e-05
+categorical__model_Yaris,3.407835616105958e-05
+categorical__model_KUV 100,3.3985502744382326e-05
+categorical__model_Mobilio,3.2422081719688276e-05
+categorical__model_Micra,3.079894058844577e-05
+categorical__model_maruti-suzuki-dzire,3.069503237392045e-05
+categorical__model_3 Series Gran Limousine,3.0691522545218075e-05
+categorical__model_S-Cross,2.909339774200158e-05
+categorical__model_Ambassador,2.8212820930027102e-05
+categorical__model_Ritz,2.7818787510535593e-05
+categorical__model_BRV,2.7620670648502715e-05
+categorical__model_Alto,2.7429597497795274e-05
+categorical__model_GO,2.6977948023408168e-05
+categorical__model_Virtus,2.6778254330636236e-05
+categorical__model_Safari Storme,2.6687575060964173e-05
+categorical__model_WRV,2.6321307539139023e-05
+categorical__model_Xcent,2.6016479905850014e-05
+categorical__model_Santa Fe,2.5528154789888772e-05
+categorical__model_Swift-Dzire-Tour,2.5415917748655608e-05
+categorical__brand_Ambassador,2.4483566218704186e-05
+categorical__model_Ignis,2.443981077650499e-05
+categorical__model_Kushaq,2.3921335640289186e-05
+categorical__model_Dzire,2.2700364628514932e-05
+categorical__model_Vitara Brezza,2.2682579786727913e-05
+categorical__model_C Class,2.1884402706319506e-05
+categorical__model_Santro Xing,2.1822171071691954e-05
+categorical__model_Magnite,2.141395900699816e-05
+categorical__model_Ameo,2.064468922310562e-05
+categorical__model_CLS-Class,2.0568129634946434e-05
+categorical__model_Baleno-RS,2.050556167958762e-05
+categorical__model_Laura,2.0297490745727488e-05
+categorical__model_Fronx ,1.9796146074423667e-05
+categorical__model_PATROL,1.9790304854585832e-05
+categorical__model_Bolt,1.9401600481685927e-05
+categorical__model_Brio,1.8444797918217483e-05
+categorical__model_Redi Go,1.8321382803632776e-05
+categorical__model_Vento,1.7873196436584433e-05
+categorical__model_Indigo Ecs,1.7865891025681327e-05
+categorical__model_S60 Cross Country,1.771415201129713e-05
+categorical__brand_Ssangyong,1.7590376370788382e-05
+categorical__model_3 DOOR,1.6814998676895526e-05
+categorical__model_CR-V,1.6318717414109268e-05
+categorical__model_Wagon-R-1-0,1.528195778729308e-05
+categorical__model_EON,1.4432267846914492e-05
+categorical__model_Etios Liva,1.3929470287142364e-05
+categorical__model_Exter,1.3416497978239578e-05
+categorical__model_Slavia,1.3291155733550586e-05
+categorical__model_i20 Active,1.246554136640035e-05
+categorical__brand_Force,1.2082651220429713e-05
+categorical__model_Accord,1.1074011150855575e-05
+categorical__model_New Elantra,1.1048289420987076e-05
+categorical__model_AMG A35,1.051199123502238e-05
+categorical__model_Kiger,1.0497001989402029e-05
+categorical__model_Sail U-VA,1.03700957145901e-05
+categorical__age_group_15+ Years,1.0287814710233467e-05
+categorical__model_S-Cross1,1.0115158084848714e-05
+categorical__model_Aspire,1.0104698792023971e-05
+categorical__model_Corolla,1.008811621389293e-05
+categorical__model_Alto 800,1.0036901103248722e-05
+categorical__model_Free Style,1.0028600630913867e-05
+categorical__model_Wagon R,8.965843851145993e-06
+categorical__model_Trailblazer,8.071256453790007e-06
+categorical__model_Cooper 5 DOOR,7.970970295791508e-06
+categorical__model_Sx4,7.961045739560474e-06
+categorical__brand_Fiat,7.944075169327022e-06
+categorical__model_Tigor,7.886125448909614e-06
+categorical__model_RE60,7.876224343112388e-06
+categorical__model_New Santro,7.870862247353006e-06
+categorical__model_800,7.844956340745705e-06
+categorical__model_Bolero Power Plus,7.679435383640513e-06
+categorical__model_Motors FM Gurkha,6.513444338335238e-06
+categorical__model_Sunny,6.409013529629682e-06
+categorical__brand_Rolls-Royce,6.371432878971545e-06
+categorical__model_Nuvosport,6.3300237329543525e-06
+categorical__model_Indica V2,6.232196589410601e-06
+categorical__model_Carens,6.197794989711915e-06
+categorical__model_Sail,5.996267126492892e-06
+categorical__model_i20 N Line,5.88246564212901e-06
+categorical__model_RediGO,5.6886186271036954e-06
+categorical__brand_Bajaj,5.382554879534054e-06
+categorical__model_Indica Vista,5.3284530111824185e-06
+categorical__model_Accent,5.150169446839597e-06
+categorical__model_Fiesta Classic,5.052828037052621e-06
+categorical__model_tata-punch,4.980615466613165e-06
+categorical__model_Celerio-X,4.917046142042614e-06
+categorical__model_Countryman,4.861334147967338e-06
+categorical__model_Outlander,4.817496731083886e-06
+categorical__model_Sumo Gold,4.4354205505361246e-06
+categorical__model_Wagon-R-Stingray,4.290417955559041e-06
+categorical__model_H5x,4.098725966807047e-06
+categorical__model_Alto K10,4.038507620535238e-06
+categorical__model_Punto EVO,3.9897780558093764e-06
+categorical__model_Ssangyong-Rexton,3.783100680998329e-06
+categorical__model_Zen-Estilo,3.706161056251536e-06
+categorical__model_Figo Aspire,3.701069203303932e-06
+categorical__model_Punto,3.687994811630814e-06
+categorical__model_Indica,3.6446448467273837e-06
+categorical__model_A-Star,3.3342565432091727e-06
+categorical__model_1 Series,3.3129192430537083e-06
+categorical__model_Verito,3.2696535110559006e-06
+categorical__model_Venue N Line,3.255924672064903e-06
+categorical__model_Hi-Lande Isuzu Hi-Lander,3.253344921084927e-06
+categorical__model_KUV100 NXT,3.1381317543572898e-06
+categorical__model_Celerio X,2.998030706666472e-06
+categorical__model_5 Series Gt,2.9393199356653596e-06
+categorical__model_Phantom Drop HeadCoupe,2.910885897627193e-06
+categorical__model_S80,2.7422850769277853e-06
+categorical__model_Nano Genx,2.727231799755899e-06
+categorical__model_WR-V,2.5923026556965217e-06
+categorical__model_Enjoy,2.367225020149902e-06
+categorical__model_Spark,2.3445609722274477e-06
+categorical__model_Motors FM Force One Test,2.2902151807839655e-06
+categorical__model_Tavera,2.2693868390754347e-06
+categorical__model_Lodgy,2.1572472884708867e-06
+categorical__model_Fabia,2.104541338169705e-06
+categorical__model_Pulse,1.8447869192278798e-06
+categorical__model_Urban Cross,1.7326469271167076e-06
+categorical__model_Indigo Cs,1.7206150444488697e-06
+categorical__model_Estilo,1.690325988629996e-06
+categorical__model_E-20,1.6558392722084794e-06
+categorical__model_New-gen Swift,1.5659884357018413e-06
+categorical__model_Cooper Clubman,1.499632448681263e-06
+categorical__model_Cedia,1.2706649850162322e-06
+categorical__model_Fronx,1.2346793821798645e-06
+categorical__model_Indica Ev2,1.1543880575350126e-06
+categorical__model_Captur,1.0858143588074933e-06
+categorical__model_TUV 300,1.0723968635622057e-06
+categorical__model_Manza,1.0175938523281524e-06
+categorical__model_Zen Estilo,9.667359330214604e-07
+categorical__model_Etios Cross,9.175785936327269e-07
+categorical__model_Quanto,8.7474883932092e-07
+categorical__model_Kicks,8.644248965313471e-07
+categorical__model_Sumo Grande MK II,8.158588852960246e-07
+categorical__model_GO Plus,8.056342362622939e-07
+categorical__model_MICRA PRIMO,7.759685356662559e-07
+categorical__model_Cooper,7.701150502107619e-07
+categorical__model_Elevate,7.02487230277023e-07
+categorical__model_Vista Tech,6.861064862367302e-07
+categorical__model_Micra Active,6.811790993761271e-07
+categorical__model_Gypsy,6.509714315291481e-07
+categorical__model_Optra Magnum,6.019779932372534e-07
+categorical__model_Bolero Neo Plus,5.87773590324494e-07
+categorical__model_ Wagon R,5.641758565141174e-07
+categorical__model_Grand Punto,5.328053978779845e-07
+categorical__model_TUV 300-plus,5.077876977658014e-07
+categorical__model_Lancer,4.783085644485091e-07
+categorical__model_XUV300,4.6149370925727005e-07
+categorical__model_Fiesta,4.4897603670355463e-07
+categorical__model_Motors FM Trax Cruiser,4.430462046132346e-07
+categorical__model_Jeep,4.410933791077072e-07
+categorical__model_Stingray,4.258618864061453e-07
+categorical__model_Fluence,4.0420225665755793e-07
+categorical__model_Linea,3.353697549802698e-07
+categorical__model_Wagon R 1.0,3.124140502027316e-07
+categorical__model_Corsa,3.109279890761087e-07
+categorical__model_Polo GTI,3.10622264787271e-07
+categorical__brand_Opel,2.716790657992962e-07
+categorical__model_Renault Logan,2.6658124822001387e-07
+categorical__model_New Accord,1.8071938167992518e-07
+categorical__model_CrossPolo,1.47212354615917e-07
+categorical__model_Xenon XT,1.4034317669648947e-07
+categorical__model_Ikon,1.354864198883837e-07
+categorical__model_Scala,1.0807141995680879e-07
+categorical__model_Grand i10 Prime,1.0784785480608032e-07
+categorical__model_SX4,9.064797792622734e-08
+categorical__model_Captiva,4.550909983111628e-08
+categorical__model_Getz,3.745535956123069e-08
+categorical__model_OptraSRV,3.6984291599625243e-08
+categorical__model_Sonata Embera,2.9350614956768327e-08
+categorical__model_Sumo,1.6350908089895106e-08
+categorical__model_Sumo Victa,1.3681504460505604e-08
+categorical__model_Accent Hatchback,4.077786257808475e-09
+categorical__model_Indigo Marina,1.7248828148329517e-09
